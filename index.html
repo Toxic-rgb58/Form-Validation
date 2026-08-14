@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form Validation</title>
+    <link rel="stylesheet" href="ffs.css">
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Signup Form</h2>
+
+    <form id="signupForm">
+
+        <div class="input-container">
+            <input type="text" id="name" placeholder="Full Name">
+            <small class="error" id="nameError"></small>
+        </div>
+
+
+        <div class="input-container">
+            <input type="email" id="email" placeholder="Email">
+            <small class="error" id="emailError"></small>
+        </div>
+
+
+        <div class="input-container">
+            <input type="tel" id="phone" placeholder="Phone Number">
+            <small class="error" id="phoneError"></small>
+        </div>
+
+
+        <div class="input-container password-field">
+            <input type="password" id="password" placeholder="Password">
+            <span class="toggle-password" onclick="togglePassword('password')">
+            </span>
+            <small class="error" id="passwordError"></small>
+        </div>
+
+
+        <div class="input-container password-field">
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+            <span class="toggle-password" onclick="togglePassword('confirmPassword')">
+            </span>
+            <small class="error" id="confirmPasswordError"></small>
+        </div>
+
+
+        <button type="submit">Signup</button>
+
+    </form>
+
+    <p id="successMessage" class="success-message"></p>
+
+</div>
+
+
+<script src="ffs.js"></script>
+
+</body>
+</html>

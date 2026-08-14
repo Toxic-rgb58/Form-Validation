@@ -1,0 +1,169 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background: linear-gradient(135deg,#84fab0,#8fd3f4);
+
+    font-family: Arial, sans-serif;
+}
+
+
+
+.form-container {
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+
+    width:350px;
+
+    text-align:center;
+
+    transition:0.3s;
+
+}
+
+
+
+.form-container:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+
+h2{
+
+    margin-bottom:25px;
+
+}
+
+
+
+.input-container{
+
+    margin-bottom:18px;
+
+    position:relative;
+
+}
+
+
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+    font-size:15px;
+
+}
+
+
+
+input:focus{
+
+    outline:none;
+
+    border-color:#28a745;
+
+}
+
+
+
+.password-field input{
+
+    padding-right:45px;
+
+}
+
+
+
+.toggle-password{
+
+    position:absolute;
+
+    right:12px;
+
+    top:12px;
+
+    cursor:pointer;
+
+}
+
+
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#28a745;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    font-size:16px;
+
+}
+
+
+
+button:hover{
+
+    background:#218838;
+
+}
+
+
+
+.error{
+
+    color:red;
+
+    font-size:12px;
+
+    display:block;
+
+    text-align:left;
+
+    margin-top:5px;
+
+}
+
+
+
+.success-message{
+
+    color:green;
+
+    font-weight:bold;
+
+    display:none;
+
+}
